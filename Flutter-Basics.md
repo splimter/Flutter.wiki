@@ -21,7 +21,7 @@ The first thing to do is to import a Library from Flutter to get content on scre
 
 **home**: This is the route that is displayed first when the application is started normally.
 
-**Text**: widget displays a string of text with single style.
+* **Text**: widget displays a string of text with single style.
 
 **MaterialApp**: A convenience widget that wraps a number of widgets that are commonly required for material design applications.
 
@@ -38,6 +38,12 @@ var app = MaterialApp(
     ),
   );
 ```
-[**Scaffold**]: Implements the basic material design visual layout structure.
-[**AppBar**](https://docs.flutter.io/flutter/material/AppBar-class.html)
+**[Scaffold](https://docs.flutter.io/flutter/material/Scaffold-class.html)**: Implements the basic material design visual layout structure.
+
+* **[AppBar](https://docs.flutter.io/flutter/material/AppBar-class.html)**: which is a horizontal bar typically shown at the top of an app.
+
+* * **title**: The primary widget displayed in the appbar.
+
+
+
 Flutter [Documentation](https://docs.flutter.io/index.html) && [Material Compenents](https://flutter.dev/docs/development/ui/widgets/material)
