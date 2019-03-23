@@ -8,7 +8,7 @@ Download and install the [Java JDK](https://www.oracle.com/technetwork/java/java
 
 Download and install [Android Studio](https://developer.android.com/studio), make sure to install the SDK (do not chose the pre/beta/last release version) and HAXM, after finishing make a virtual device in AVD manager.
 
-Open the System pane under System and Security in the Windows Control Panel, then click on Change settings.... Open the Advanced tab and click on Environment Variables and create a new ANDROID_HOME user variable that points to the path to your Android SDK.
+From the Start search bar, type `env` and select Environment Variables,under **system variable** create a new `ANDROID_HOME` user variable that points to the path to your Android SDK.
 
 
 * Install the Dart SDK:
@@ -34,4 +34,16 @@ _Text Editor_:
 
 **_note_**: if you use Sublime press `ctrl+shift+p`, write `install package` then chose the `dart` plugin then fellow config instruction.
 
-_Online Dart Practice_: [DartPad](https://dartpad.dartlang.org/)
+_Online Dart Practice_: [DartPad](https://dartpad.dartlang.org/).
+
+* Install the Flutter
+
+Download the following installation bundle to get the latest stable release of the [Flutter SDK](https://storage.googleapis.com/flutter_infra/releases/stable/windows/flutter_windows_v1.2.1-stable.zip).
+
+Extract the zip file and place the contained flutter in the desired installation location for the Flutter SDK.
+
+From the Start search bar, type `env` and select Edit environment variables for your account.
+
+Under User variables check if there is an entry called Path:
+* * If the entry does exist, append the full path to `flutter\bin` using ; as a separator from existing values.
+* * If the entry does not exist, create a new user variable named Path with the full path to flutter\bin as its value.
