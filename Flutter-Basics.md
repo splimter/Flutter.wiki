@@ -56,7 +56,7 @@ var app = MaterialApp(
 
 ### Using custom Widget
 
-On the custom Widget (app.dart):
+On the custom Widget:
 ```javascript
 import 'package:flutter/material.dart';
 
