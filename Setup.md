@@ -1,6 +1,7 @@
 # Gathering tools
 
 * Install the Java SDK:
+
 Download and install the [Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
 * Install the Android SDK and Emulator:
