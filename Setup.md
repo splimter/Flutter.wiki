@@ -32,7 +32,4 @@ To upgrade the Dart SDK, run this command (add --pre to upgrade the dev release)
 <i>Text Editor</i>:
 [Visual Studio Code](https://code.visualstudio.com/download), [Sublime](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/) are good Text Editor were u can edit your React Native project.
 
-_Text Editor_:
-[Visual Studio Code](https://code.visualstudio.com/download), [Sublime](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/) are good Text Editor were u can edit your React Native project.
-
 _Online Dart Practice_: [DartPad](https://dartpad.dartlang.org/)
