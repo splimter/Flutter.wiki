@@ -48,7 +48,7 @@ Under User variables check if there is an entry called Path:
 * * If the entry does exist, append the full path to `flutter\bin` using ; as a separator from existing values.
 * * If the entry does not exist, create a new user variable named Path with the full path to flutter\bin as its value.
 
-#Quick Start
+# Quick Start
 
 Lunch the emulator on AVD Manager, when ready lunch the command `flutter doctor`, Fix the problems if founded, run `flutter devices` to check of the emulator work.
 
