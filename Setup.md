@@ -1,17 +1,17 @@
 # Gathering tools
 
-* Install the Java SDK:
+### Install the Java SDK:
 
 Download and install the [Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
-* Install the Android SDK and Emulator:
+### Install the Android SDK and Emulator:
 
 Download and install [Android Studio](https://developer.android.com/studio), make sure to install the SDK (do not chose the pre/beta/last release version) and HAXM, after finishing make a virtual device in AVD manager.
 
 From the Start search bar, type `env` and select Environment Variables,under **system variable** create a new `ANDROID_HOME` user variable that points to the path to your Android SDK.
 
 
-* Install the Dart SDK:
+### Install the Dart SDK:
 
 Download and install [nodeJS](https://nodejs.org/en/download/).
 
@@ -36,7 +36,7 @@ _Text Editor_:
 
 _Online Dart Practice_: [DartPad](https://dartpad.dartlang.org/).
 
-* Install the Flutter
+### Install the Flutter
 
 Download the following installation bundle to get the latest stable release of the [Flutter SDK](https://storage.googleapis.com/flutter_infra/releases/stable/windows/flutter_windows_v1.2.1-stable.zip).
 
