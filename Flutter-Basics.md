@@ -51,7 +51,7 @@ var app = MaterialApp(
 
 * **[FloatingActionButton](https://docs.flutter.io/flutter/material/FloatingActionButton-class.html)**: which is a circular button typically shown in the bottom right corner of the app using the `floatingActionButton` property.
 * * **child**: The widget below this widget in the tree.
-* * * **Icon**: Creates an icon, Icons.<material_icons(1)>
+* * * **Icon**: Creates an icon, `Icons.<material_icons(1)>`
 * * **onPressed**: called when the button is tapped.
 
 ### Using custom Widget
