@@ -134,6 +134,10 @@ Widget build(context) {
 
 * `decoration` The decoration to paint behind the child.
 * * [`BoxDecoration`](https://docs.flutter.io/flutter/painting/BoxDecoration-class.html)  The BoxDecoration class provides a variety of ways to draw a box.
+* * `margin` Empty space to surround the decoration and child.
+* * `padding` Empty space to inscribe inside the decoration. The child, if any, is placed inside this padding.
+* * `child` The child contained by the container. This widget can only have one child. To lay out multiple children, let this widget's child be a widget such as [Row](https://docs.flutter.io/flutter/widgets/Row-class.html), [Column](https://docs.flutter.io/flutter/widgets/Column-class.html), or [Stack](https://docs.flutter.io/flutter/widgets/Stack-class.html), which have a [**`children`**](https://docs.flutter.io/flutter/widgets/MultiChildRenderObjectWidget/children.html) property, and then provide the children to that widget.
+
 
 check the [exemple](https://github.com/splimter/Dart/blob/master/App01/src/ImgList.dart).
 
