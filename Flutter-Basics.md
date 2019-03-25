@@ -40,14 +40,16 @@ var app = MaterialApp(
       	//child: Text('+'),
       	child: Icon(Icons.add),
         onPressed: () { print("cliked me"); },
-      ),
+        ),
     ),
-  );
+);
 ```
 **[Scaffold](https://docs.flutter.io/flutter/material/Scaffold-class.html)**: Implements the basic material design visual layout structure.
 
 * **[AppBar](https://docs.flutter.io/flutter/material/AppBar-class.html)**: which is a horizontal bar typically shown at the top of an app using the `appBar` property.
 * * **title**: The primary widget displayed in the appbar.
+
+* **body**: The primary content of the scaffold.
 
 * **[FloatingActionButton](https://docs.flutter.io/flutter/material/FloatingActionButton-class.html)**: which is a circular button typically shown in the bottom right corner of the app using the `floatingActionButton` property.
 * * **child**: The widget below this widget in the tree.
@@ -67,6 +69,8 @@ class <Widget_Name> extends StatelessWidget{
 }
 ```
 
+The custome widget must be imported in order to be used.
+
 On The Main:
 ```javascript
 import 'package:flutter/material.dart';
@@ -76,6 +80,62 @@ void main(){
   runApp(<Widget_Name>());
 }
 ```
+
+### HTTP reqest
+
+To send a [get](https://pub.dartlang.org/documentation/http/latest/http/get.html) reqest:
+```javascript
+void func() async{
+    var res = await get('<url>');
+    var data = json.decode(res.body);
+}
+```
+
+`get` Sends an HTTP GET request with the given headers to the given URL.
+
+`json.decode` Converts data in JSON format into a data object.
+
+If you want to specify a model for the parsed Json:
+
+```javascript
+class <Model> {
+  <type> <var_name>;
+
+  //Ctor
+
+  Model.fromJson(Map<String, dynamic> parsedJson){
+    <var_name> = parsedJson['<API_Key_Name>'];
+  }
+}
+```
+
+### ListView
+
+```javascript
+Widget build(context) {
+    return ListView.builder(
+        itemCount: <num_of_item>,
+        itemBuilder: (context){
+          return <Widget>;
+        }
+    );
+  }
+```
+
+`ListView.builder` Creates a scrollable, linear array of widgets that are created on demand.
+
+* The `itemCount` callback will be called only with indices greater than or equal to zero and less than itemCount.
+
+* The `itemBuilder` should actually create the widget instances when called.
+
+### Container
+
+`Container` A convenience widget that combines common painting, positioning, and sizing widgets.
+
+* `decoration` The decoration to paint behind the child.
+* * [`BoxDecoration`](https://docs.flutter.io/flutter/painting/BoxDecoration-class.html)  The BoxDecoration class provides a variety of ways to draw a box.
+
+check the [exemple](https://github.com/splimter/Dart/blob/master/App01/src/ImgList.dart).
 
 _Flutter [Documentation](https://docs.flutter.io/index.html) && [Material Compenents](https://flutter.dev/docs/development/ui/widgets/material)_
 
