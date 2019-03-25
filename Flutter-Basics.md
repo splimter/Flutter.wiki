@@ -81,6 +81,73 @@ void main(){
 }
 ```
 
+### Forms
+
+```javascript
+  Widget Field(){
+    return TextFormField(
+      keyboardType: TextInputType.emailAddress,
+      //obscureText: true,
+      decoration: InputDecoration(
+        labelText: 'Email Adress',
+        hintText: 'you@company.com',
+      ),
+    );
+  }
+```
+
+`TextFormField` A FormField that contains a TextField.
+* `InputDecoration` The border, labels, icons, and styles used to decorate a Material Design text field, using the **decoration** property.
+* * `labelText` Text that describes the input field.
+* * `hintText` Text that suggests what sort of input the field accepts.
+* `TextInputType.<KeybordType>` The [type]((https://docs.flutter.io/flutter/services/TextInputType-class.html#constants)) of information for which to optimize the text input control, using the **keyboardType** property.
+* `obscureText: <boolean>` if true it will show DOT for password usage, by default flase.
+
+```javascript
+Widget submitField(){
+  return RaisedButton(
+    child: Text('Login'),
+    onPressed: (){},
+  );
+}
+```
+
+[`RaisedButton`](https://docs.flutter.io/flutter/material/RaisedButton/RaisedButton.html) A material design "raised button".
+
+To perform a Form validation we need a key that store the submite data, `final <keyName> = GlobalKey<FormState>();`.
+
+`GlobalKey` A key that is unique across the entire app.
+
+`FormState` A FormState object can be used to **`save`**, **`reset`**, and **`validate`** every **FormField** that is a descendant of the associated **Form**.
+
+To store a Form data into a varibale:
+```javascript
+onSaved: (value){
+  <var> = value;
+},
+```
+
+To validate a Form data:
+```javascript
+validator: (value) {
+    if (<valid_cond>)
+      return <not_isValidated>;
+    return <isValidated>; //usualy null
+}
+```
+
+to call them you can use the onPressed property:
+```javascript
+onPressed: () {
+  if (<keyName>.currentState.validate())
+      <keyName>.currentState.save();
+    <keyName>.currentState.reset();
+},
+```
+
+`currentState` The State for the widget in the tree that currently has this global key.
+
+
 ### HTTP reqest
 
 To send a [get](https://pub.dartlang.org/documentation/http/latest/http/get.html) reqest:
