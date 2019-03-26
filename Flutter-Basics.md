@@ -96,10 +96,12 @@ void main(){
   }
 ```
 
-`TextFormField` A FormField that contains a TextField.
+`TextFormField` A **FormField** that contains a TextField.
 * `InputDecoration` The border, labels, icons, and styles used to decorate a Material Design text field, using the **decoration** property.
 * * `labelText` Text that describes the input field.
 * * `hintText` Text that suggests what sort of input the field accepts.
+* * `errorText` Text that appears below the input child and the border.
+
 * `TextInputType.<KeybordType>` The [type]((https://docs.flutter.io/flutter/services/TextInputType-class.html#constants)) of information for which to optimize the text input control, using the **keyboardType** property.
 * `obscureText: <boolean>` if true it will show DOT for password usage, by default flase.
 
