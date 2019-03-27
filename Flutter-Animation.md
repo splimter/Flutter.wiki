@@ -1,0 +1,61 @@
+# Flutter Animation
+
+`theme` Default visual properties, like colors fonts and shapes, for this app's material widgets.
+* `ThemeData` Holds the color and typography values for a material design theme.
+* `primarySwatch` Defines a single color as well a color swatch with ten shades of the color.
+
+[`Animation<T>`](https://api.flutter.dev/flutter/animation/Animation-class.html) An animation consists of a value (of type T) together with a status. The status indicates whether the animation is conceptually running from beginning to end or from the end back to the beginning.
+
+[`AnimationController`](https://api.flutter.dev/flutter/animation/AnimationController-class.html) A controller for an animation.
+
+`Tween(begin: <val>, end: <val>`A linear interpolation between a beginning and ending value.
+
+`CurvedAnimation(parent: AnimationController, curve: Curve` is useful when you want to apply a non-linear Curve to an animation object,
+
+* [Curves.easeIn](https://api.flutter.dev/flutter/animation/Curves/easeIn-constant.html) A cubic animation curve that starts slowly and ends quickly.
+
+[`AnimationStatus`](https://api.flutter.dev/flutter/animation/AnimationStatus-class.html#constants) The status of an animation
+
+[`AnimatedBuilder`](https://api.flutter.dev/flutter/widgets/AnimatedBuilder-class.html) is useful for more complex widgets that wish to include an animation as part of a larger build function.
+
+[`GestureDetector`](https://api.flutter.dev/flutter/widgets/GestureDetector-class.html) A widget that detects gestures.
+
+[`Transform`](https://api.flutter.dev/flutter/widgets/Transform-class.html#constructors) A widget that applies a transformation before painting its child.
+
+
+for veiw helper use the flag `debugPaintSizeEnabled = true;` in **main**, need to be imported `import 'package:flutter/rendering.dart';`.
+
+### Setting up animation
+
+First we need to declare the animation.
+```javascript
+  Animation<double> <varAnim>;
+  AnimationController <varCont>;
+```
+
+After that we set the initail state
+```javascript
+initState() {
+	super.initState();
+	<varCont> = AnimationController(
+		duration: Duration(<TIME>: <val>),
+		vsync: this,
+	);
+    <varAnim> = Tween(begin: <iniVal>, end: endVal)
+        .animate(CurvedAnimation(parent: <varCont>, curve: Curves.<eum>));
+```
+
+you can add a listener:
+```javascript
+<varAnim>.addStatusListener((status) {
+	if (status == AnimationStatus.<STATUS>)
+	<varCont>.<Action>;
+});
+```
+
+you can use the `AnimationController` object to invok some action like:
+````javascript
+<varCont>.forward();	// start the animation from 0 to 1.
+<varCont>.reverse();	// replay the animation from 1 to 0.
+<varCont>.reset();		// rest the animation to 0.
+```
