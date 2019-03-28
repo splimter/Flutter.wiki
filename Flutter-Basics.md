@@ -27,6 +27,14 @@ The first thing to do is to import a Library from Flutter to get content on scre
 
 `runApp(<Widget_app>)` Inflate the given widget and attach it to the screen.
 
+### Flutter Layouts
+
+The core of Flutter’s layout mechanism is widgets. In Flutter, almost everything is a widget—even layout models are widgets. The images, icons, and text that you see in a Flutter app are all widgets. But things you don’t see are also widgets, such as the rows, columns, and grids that arrange, constrain, and align the visible widgets.
+
+![](https://flutter.dev/assets/ui/layout/sample-flutter-layout-46c76f6ab08f94fa4204469dbcf6548a968052af102ae5a1ae3c78bc24e0d915.png)
+
+more on [Layouts in Flutter](https://flutter.dev/docs/development/ui/layout)
+
 ### An Exemple of using Scaffold
 
 ```javascript
