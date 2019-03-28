@@ -13,7 +13,7 @@ add these as dependencies:
 _Not Finished ;(_
 
 # Firebase CRUD
-
+## Setup
 * Goto [Firebase](https://console.firebase.google.com) make a project, enable `test mdoe`.
 * In Database make a Collection sample.
 * In Project Overview, Add Firebase to your Android app.
@@ -26,6 +26,7 @@ In you working dir goto `android\app\src\main\AndroidManifest.xml` file, then co
 * Skip all
 * goto `pubspec.yaml` file and add `cloud_firestorm` under **dependencies**.
 
+## Operate
 In order to use the firebase in your app add the `import 'package:cloud_firestore/cloud_firestore.dart';`.
 
 To be able to do the **CRUD** on your database, you need to make a variable that will control it.
