@@ -61,3 +61,35 @@ you can use the `AnimationController` object to invok some action like:
 ```
 
 Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/App04/lib).
+
+### Audio
+
+Setup
+
+```
+dependencies:
+  audioplayers: ^0.10.1
+
+flutter:
+  assets:
+    - assets/
+```
+
+Make a folder **assets** in root project.
+
+Import the libraries:
+```javascript
+import 'package:audioplayers/audio_cache.dart';
+import 'package:audioplayers/audioplayers.dart';
+```
+
+Add the Audio instances:
+```javascript
+AudioCache audioCache = new AudioCache();
+AudioPlayer advancedPlayer = new AudioPlayer();
+```
+
+Start the audio:
+```javascript
+onPressed: () {audioCache.play('<Audio>.mp3');}
+```

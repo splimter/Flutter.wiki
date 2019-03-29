@@ -1,15 +1,20 @@
 # Flutter Data Fetching and Storing
-### Setup
+### Plugin
 `sqflite` SQLite plugin for Flutter. Supports both iOS and Android.
+
 `path_provider` A Flutter plugin for finding commonly used locations on the filesystem. Supports iOS and Android.
 
-add these as dependencies:
+`http` A composable, Future-based library for making HTTP requests.
+
+dependencies:
 ```bash
   sqflite: ^1.1.3
   path_provider: ^0.5.0
   http: ^0.12.0+1
 ```
 
+_Not Finished ;(_
+_Not Finished ;(_
 _Not Finished ;(_
 
 # Shared Preference
@@ -41,6 +46,11 @@ SharedPreferences sharedPreferences;
 * Use the `controller` atribute to assing that varibale.
 
 Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/SharedPref).
+
+# SQLite
+_Wating Fethi_
+_Wating Fethi_
+_Wating Fethi_
 
 # Firebase CRUD
 ## Setup
