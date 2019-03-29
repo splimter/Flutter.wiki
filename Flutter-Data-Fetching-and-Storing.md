@@ -12,6 +12,34 @@ add these as dependencies:
 
 _Not Finished ;(_
 
+# Shared Preference
+Add the dependencies: `shared_preferences: ^0.5.1+2`.
+Import: `import 'package:shared_preferences/shared_preferences.dart';`
+
+### Initialization
+```javascript
+SharedPreferences sharedPreferences;
+
+  save() async {
+    sharedPreferences = await SharedPreferences.getInstance();
+    setState(() {
+      sharedPreferences.set<Type>(<key>, <TextEditingController>.text);
+    });
+  }
+
+  load() async {
+    sharedPreferences = await SharedPreferences.getInstance();
+    setState(() {
+      <TextEditingController>.text = sharedPreferences.getString(<key>);
+    });
+  }
+```
+### hint
+* Use a ` TextEditingController` variable to get the input from `TextField`.
+* Use the `controller` atribute to assing that varibale.
+
+Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/SharedPref).
+
 # Firebase CRUD
 ## Setup
 * Goto [Firebase](https://console.firebase.google.com) make a project, enable `test mdoe`.
