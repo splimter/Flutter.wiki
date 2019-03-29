@@ -54,8 +54,10 @@ you can add a listener:
 ```
 
 you can use the `AnimationController` object to invok some action like:
-````javascript
+```javascript
 <varCont>.forward();	// start the animation from 0 to 1.
 <varCont>.reverse();	// replay the animation from 1 to 0.
 <varCont>.reset();		// rest the animation to 0.
 ```
+
+Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/App04/lib).
