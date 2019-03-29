@@ -64,8 +64,7 @@ Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/App04/li
 
 ### Audio
 
-Setup
-
+Dependencies:
 ```
 dependencies:
   audioplayers: ^0.10.1
@@ -77,7 +76,7 @@ flutter:
 
 Make a folder **assets** in root project.
 
-Import the libraries:
+Import:
 ```javascript
 import 'package:audioplayers/audio_cache.dart';
 import 'package:audioplayers/audioplayers.dart';
@@ -92,4 +91,81 @@ AudioPlayer advancedPlayer = new AudioPlayer();
 Start the audio:
 ```javascript
 onPressed: () {audioCache.play('<Audio>.mp3');}
+```
+
+### Notification
+
+Dependencies:
+```
+dependencies:
+  flutter_local_notifications: ^0.5.2
+```
+
+* Optional: add image inside drawable directory for Notificaiton Icon:
+
+`(flutter_app_name) > android > app > src > res > drawable > app_icon.png`
+
+Else you can use `@mipmap/ic_launcher` as default icon.
+
+* Optional: add audio inside res directory for Notificaiton song:
+
+`(flutter_app_name )> android > app > src > res > raw > song.mp3`
+
+
+initialize the Flutter Notification Plugin:
+```javascript
+  FlutterLocalNotificationsPlugin flutterLocalNotificationsPlugin;
+
+  @override
+  initState() {
+    super.initState();
+    var initializationSettingsAndroid =
+    new AndroidInitializationSettings('<icon>');
+    var initializationSettingsIOS = new IOSInitializationSettings();
+    var initializationSettings = new InitializationSettings(
+        initializationSettingsAndroid, initializationSettingsIOS);
+    flutterLocalNotificationsPlugin = new FlutterLocalNotificationsPlugin();
+    flutterLocalNotificationsPlugin.initialize(initializationSettings,
+        onSelectNotification: <ACTION>);
+  }
+```
+
+Customize the Notification:
+```javascript
+Future showNotification() async {
+  var androidPlatformChannelSpecifics = new AndroidNotificationDetails(
+      'your channel id', 'your channel name', 'your channel description',
+      sound: '<sound>', //playSound: false
+      importance: Importance.<Importance>,
+      priority: Priority.<Priority>);
+  var iOSPlatformChannelSpecifics =
+  new IOSNotificationDetails(sound: "<sound>"); //presentSound: false
+  var platformChannelSpecifics = new NotificationDetails(
+      androidPlatformChannelSpecifics, iOSPlatformChannelSpecifics);
+  await flutterLocalNotificationsPlugin.show(
+    0,
+    '<Notification_Title>t',
+    '<Notification_desc>',
+    platformChannelSpecifics,
+    payload: '<Notification_Payload>',
+  );
+}
+```
+
+Trigger the notification:
+```javascript
+onPressed: () => showNotification
+```
+
+### Dialog
+```javascript
+Future dialog(String payload) {
+  showDialog(
+    context: context,
+    builder: (_) => new AlertDialog(
+      title: new Text('title'),
+      content: new Text('content'),
+    ),
+  );
+}
 ```
