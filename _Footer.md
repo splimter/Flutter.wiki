@@ -1,1 +1,1 @@
-_**##                                              Enjoy Fluttering**_
+##                                              Enjoy Fluttering
