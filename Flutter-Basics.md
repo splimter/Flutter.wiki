@@ -146,7 +146,7 @@ validator: (value) {
 }
 ```
 
-to call them you can use the onPressed property:
+To call them you can use the onPressed property:
 ```javascript
 onPressed: () {
   if (<keyName>.currentState.validate())
@@ -156,6 +156,8 @@ onPressed: () {
 ```
 
 `currentState` The State for the widget in the tree that currently has this global key.
+
+Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/App02).
 
 
 ### HTTP reqest
@@ -216,7 +218,7 @@ Widget build(context) {
 * * `child` The child contained by the container. This widget can only have one child. To lay out multiple children, let this widget's child be a widget such as [Row](https://docs.flutter.io/flutter/widgets/Row-class.html), [Column](https://docs.flutter.io/flutter/widgets/Column-class.html), or [Stack](https://docs.flutter.io/flutter/widgets/Stack-class.html), which have a [**`children`**](https://docs.flutter.io/flutter/widgets/MultiChildRenderObjectWidget/children.html) property, and then provide the children to that widget.
 
 
-check the [exemple](https://github.com/splimter/Dart/blob/master/App01/src/ImgList.dart).
+Checkout the [exemple](https://github.com/splimter/Dart/blob/master/App01/src/ImgList.dart).
 
 _Flutter [Documentation](https://docs.flutter.io/index.html) && [Material Compenents](https://flutter.dev/docs/development/ui/widgets/material)_
 
