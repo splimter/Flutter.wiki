@@ -63,3 +63,5 @@ stream: <bloc>.<varS>,
 .
 onChanged:  <bloc>.<varC>,
 ```
+
+Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/App03/lib).
