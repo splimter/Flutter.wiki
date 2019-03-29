@@ -157,7 +157,7 @@ onPressed: () {
 
 `currentState` The State for the widget in the tree that currently has this global key.
 
-Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/App02).
+Checkout this, [exemple 1](https://github.com/splimter/Flutter/tree/master/App02), [exemple 2](https://github.com/splimter/Flutter/tree/master/Button%20and%20Input).
 
 
 ### HTTP reqest
