@@ -13,6 +13,8 @@ add these as dependencies:
 _Not Finished ;(_
 
 # Shared Preference
+Wraps NSUserDefaults (on iOS) and SharedPreferences (on Android), providing a persistent store for simple data. 
+
 Add the dependencies: `shared_preferences: ^0.5.1+2`.
 Import: `import 'package:shared_preferences/shared_preferences.dart';`
 
