@@ -157,6 +157,8 @@ Trigger the notification:
 onPressed: () => showNotification
 ```
 
+Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/App05).
+
 ### Dialog
 ```javascript
 Future dialog(String payload) {
