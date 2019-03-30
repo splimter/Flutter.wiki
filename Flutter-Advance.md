@@ -1,5 +1,27 @@
 # Flutter Advance
 
+_Deep Understanding Flutter -[Widget — State — BuildContext — InheritedWidget](https://medium.com/flutter-community/widget-state-buildcontext-inheritedwidget-898d671b7956)_.
+
+* A `BuildContext` is nothing else but a **reference** to the location of a Widget within the tree structure of all the Widgets which are built. They are chained and are composing a tree of `BuildContexts` (parent-children relationship).
+
+Widgets are of 2 types:
+
+* **StatelessWidget** These Widgets will not have to care about any variation, once created.
+* * The lifecycle: `initialization` && `build()`.
+* **Stateful Widget** Some other **Widgets** will handle some inner data that will change during the Widget’s lifetime. This data hence becomes **dynamic**.
+* * The lifecycle: `initState()`, `build()`, &&  `dispose()`.
+
+The set of data held by this Widget and which may vary during the lifetime of this Widget is called a `State`.
+
+**Any changes which is applied to a State forces the Widget to rebuild.**
+
+A **State** is linked to one **BuildContext** and a **BuildContext** is linked to an **instance** of a Widget.
+
+* The `[InheritedWidget](https://medium.com/flutter-community/widget-state-buildcontext-inheritedwidget-898d671b7956#5fad)` is a special Widget, that you put in the Widgets tree as a parent of another sub-tree. All widgets part of that sub-tree will have to ability to interact with the **data** which is exposed by that `InheritedWidget`.
+
+* 
+
+
 ## BLOC Pattern
 
 Its a state management system for Flutter recommended by Google developers. It helps in managing state by using **STREAMS** or **REACTIVE** approach. In general terms, data will be flowing from the **BLOC** to the **UI** or from **UI** to the **BLOC** in the form of streams, and make access of data from a central place in your project.
