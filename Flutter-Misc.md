@@ -1,4 +1,4 @@
-# Flutter Animation
+## Flutter Animation
 
 `theme` Default visual properties, like colors fonts and shapes, for this app's material widgets.
 * `ThemeData` Holds the color and typography values for a material design theme.
@@ -62,7 +62,7 @@ you can use the `AnimationController` object to invok some action like:
 
 Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/App04/lib).
 
-### Audio
+## Audio
 
 Dependencies:
 ```
@@ -93,7 +93,7 @@ Start the audio:
 onPressed: () {audioCache.play('<Audio>.mp3');}
 ```
 
-### Notification
+## Notification
 
 Dependencies:
 ```
@@ -170,4 +170,75 @@ Future dialog(String payload) {
     ),
   );
 }
+```
+
+## Painting
+
+This class recive an array of points and draw lines between points, the line are characterized by the `paint` function.
+```java
+class Painter extends CustomPainter {
+  final List<Offset> points;
+
+  Painter(this.points);
+
+  @override
+  bool shouldRepaint(Painter oldDelegate) {
+    return oldDelegate.points != points;
+  }
+
+  void paint(Canvas canvas, Size size) {
+    Paint paint = Paint()
+      ..color = Colors.<color>
+      ..strokeCap = StrokeCap.<shape>
+      ..strokeWidth = <thick>;
+
+    for (int i = 0; i < points.length - 1; i++) {
+      if (points[i] != null && points[i + 1] != null) {
+        canvas.drawLine(points[i], points[i + 1], paint);
+      }
+    }
+  }
+}
+```
+
+* `CustomPainter` A **widget** that provides a **canvas** on which to draw during the **paint** phase.
+* `Offset` Representing a point in **Cartesian** space a specified distance from a separately-maintained origin.
+* `shouldRepaint` Called whenever a new instance of the custom painter delegate class is provided to a new `CustomPaint` object is created with a new instance of the custom painter delegate class
+
+This is an array of point that store the tracked pan:
+```javascript
+ List<Offset> points = <Offset>[];
+```
+
+inside a `Widget build(BuildContext context)` we will make an area for painting:
+```java
+final Container PaintArea = Container(
+  child: CustomPaint(
+    painter: Painter(points),
+  ),
+);
+```
+
+
+This Gesture will mark the pan path with as pointes then stored into array, comes under body **atrb**:
+```javascript
+GestureDetector(
+	onPanUpdate: (DragUpdateDetails details) {
+		setState(() {
+			RenderBox box = context.findRenderObject();
+			Offset point = box.globalToLocal(details.globalPosition);
+			point = point.translate(0.0, -(AppBar().preferredSize.height));
+			points = List.from(points)..add(point);
+		});
+	},
+	onPanEnd: (DragEndDetails details) {
+		points.add(null);
+	},
+	child: PaintArea,
+),
+```
+
+Clear the `points` array:
+```javascript
+setState(() => points.clear());
 ```
