@@ -174,7 +174,7 @@ Future dialog(String payload) {
 
 ## Painting
 
-This class recive an array of points and draw lines between points, the line are characterized by the `paint` function.
+This class recive an array of points and draw lines between points, the line are characterized by the `paint` function:
 ```java
 class Painter extends CustomPainter {
   final List<Offset> points;
@@ -203,7 +203,7 @@ class Painter extends CustomPainter {
 
 * `CustomPainter` A **widget** that provides a **canvas** on which to draw during the **paint** phase.
 * `Offset` Representing a point in **Cartesian** space a specified distance from a separately-maintained origin.
-* `shouldRepaint` Called whenever a new instance of the custom painter delegate class is provided to a new `CustomPaint` object is created with a new instance of the custom painter delegate class
+* `shouldRepaint` Called whenever a new instance of the custom painter delegate class is provided to a new `CustomPaint` object is created with a new instance of the custom painter delegate class.
 
 This is an array of point that store the tracked pan:
 ```javascript
