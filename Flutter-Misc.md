@@ -213,6 +213,9 @@ This is an array of point that store the tracked pan:
 inside a `Widget build(BuildContext context)` we will make an area for painting:
 ```java
 final Container PaintArea = Container(
+  margin: EdgeInsets.all(1.0),	//Don't Modify 
+  alignment: Alignment.topLeft,	//Don't Modify 
+  color: Colors.<color>,
   child: CustomPaint(
     painter: Painter(points),
   ),
