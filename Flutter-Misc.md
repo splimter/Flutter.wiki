@@ -245,3 +245,5 @@ Clear the `points` array:
 ```javascript
 setState(() => points.clear());
 ```
+
+Checkout this [exemple](https://github.com/tensor-programming/flutter_sketcher_tutorial/tree/master/lib)
