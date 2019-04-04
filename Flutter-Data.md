@@ -1,5 +1,5 @@
-# Flutter Data Fetching and Storing
-### Plugin
+# Flutter Data
+### Plugins
 `sqflite` SQLite plugin for Flutter. Supports both iOS and Android.
 
 `path_provider` A Flutter plugin for finding commonly used locations on the filesystem. Supports iOS and Android.
@@ -14,7 +14,9 @@ dependencies:
 ```
 
 _Not Finished ;(_
+
 _Not Finished ;(_
+
 _Not Finished ;(_
 
 # Shared Preference

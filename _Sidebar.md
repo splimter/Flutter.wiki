@@ -22,14 +22,14 @@
 
 ### Flutter Misc
 
-* [Flutter Animation](https://github.com/splimter/Flutter/wiki/Flutter-Misc#flutter-animation)
+* [Animation](https://github.com/splimter/Flutter/wiki/Flutter-Misc#flutter-animation)
 * [Audio](https://github.com/splimter/Flutter/wiki/Flutter-Misc#audio)
 * [Notification](https://github.com/splimter/Flutter/wiki/Flutter-Misc#notification)
 * [Dialog](https://github.com/splimter/Flutter/wiki/Flutter-Misc#dialog)
 * [Painting](https://github.com/splimter/Flutter/wiki/Flutter-Misc#painting)
 * [Screen orientation](https://github.com/splimter/Flutter/wiki/Flutter-Misc#screen-orientation)
 
-### Flutter Data Fetching and Storing
+### Flutter Data
 
 * [Shared Preference](https://github.com/splimter/Flutter/wiki/Flutter-Data-Fetching-and-Storing#shared-preference)
 * [SQLite](https://github.com/splimter/Flutter/wiki/Flutter-Data-Fetching-and-Storing#sqlite)
