@@ -160,7 +160,7 @@ onPressed: () {
 Checkout this, [exemple 1](https://github.com/splimter/Flutter/tree/master/App02), [exemple 2](https://github.com/splimter/Flutter/tree/master/Button%20and%20Input).
 
 
-### HTTP reqest
+### HTTP request
 
 To send a [get](https://pub.dartlang.org/documentation/http/latest/http/get.html) reqest:
 ```javascript
