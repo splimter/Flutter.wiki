@@ -31,9 +31,9 @@
 
 ### Flutter Data
 
-* [Shared Preference](https://github.com/splimter/Flutter/wiki/Flutter-Data-Fetching-and-Storing#shared-preference)
-* [SQLite](https://github.com/splimter/Flutter/wiki/Flutter-Data-Fetching-and-Storing#sqlite)
-* [Firebase CRUD](https://github.com/splimter/Flutter/wiki/Flutter-Data-Fetching-and-Storing#firebase-crud)
+* [Shared Preference](https://github.com/splimter/Flutter/wiki/Flutter-Data#shared-preference)
+* [SQLite](https://github.com/splimter/Flutter/wiki/Flutter-Data#sqlite)
+* [Firebase CRUD](https://github.com/splimter/Flutter/wiki/Flutter-Data#firebase-crud)
 
 
 
