@@ -20,6 +20,12 @@
 * [RXDart](https://github.com/splimter/Flutter/wiki/Flutter-Advance#rxdart)
 * [Stream Exemple](https://github.com/splimter/Flutter/wiki/Flutter-Advance#stream-exemple)
 
+### Flutter Data
+
+* [Shared Preference](https://github.com/splimter/Flutter/wiki/Flutter-Data#shared-preference)
+* [SQLite](https://github.com/splimter/Flutter/wiki/Flutter-Data#sqlite)
+* [Firebase CRUD](https://github.com/splimter/Flutter/wiki/Flutter-Data#firebase-crud)
+
 ### Flutter Misc
 
 * [Animation](https://github.com/splimter/Flutter/wiki/Flutter-Misc#flutter-animation)
@@ -28,12 +34,3 @@
 * [Dialog](https://github.com/splimter/Flutter/wiki/Flutter-Misc#dialog)
 * [Painting](https://github.com/splimter/Flutter/wiki/Flutter-Misc#painting)
 * [Screen orientation](https://github.com/splimter/Flutter/wiki/Flutter-Misc#screen-orientation)
-
-### Flutter Data
-
-* [Shared Preference](https://github.com/splimter/Flutter/wiki/Flutter-Data#shared-preference)
-* [SQLite](https://github.com/splimter/Flutter/wiki/Flutter-Data#sqlite)
-* [Firebase CRUD](https://github.com/splimter/Flutter/wiki/Flutter-Data#firebase-crud)
-
-
-
