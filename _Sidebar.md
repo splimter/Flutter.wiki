@@ -1,7 +1,6 @@
 ### Setup
 
 * Gathering tools
-
 * Quick Start
 
 ### Flutter Basic
