@@ -247,3 +247,15 @@ setState(() => points.clear());
 ```
 
 Checkout this [exemple](https://github.com/tensor-programming/flutter_sketcher_tutorial/tree/master/lib)
+
+## Screen orientation
+import: `import 'package:flutter/services.dart';`
+
+```javascript
+void main() {
+  SystemChrome.setPreferredOrientations([DeviceOrientation.<side>,])
+      .then((_) {
+    runApp(new MyApp());
+  });
+}
+```
