@@ -9,6 +9,7 @@
 * [Flutter Layouts](https://github.com/splimter/Flutter/wiki/Flutter-Basics#flutter-layouts)
 * [An Exemple of using Scaffold](https://github.com/splimter/Flutter/wiki/Flutter-Basics#an-exemple-of-using-scaffold)
 * [Using custom Widget](https://github.com/splimter/Flutter/wiki/Flutter-Basics#using-custom-widget)
+* [Snackbar (Toast)](https://github.com/splimter/Flutter/wiki/Flutter-Basics#snackbar-toast)
 * [Forms](https://github.com/splimter/Flutter/wiki/Flutter-Basics#forms)
 * [HTTP request](https://github.com/splimter/Flutter/wiki/Flutter-Basics#http-request)
 * [ListView](https://github.com/splimter/Flutter/wiki/Flutter-Basics#listview)
@@ -34,3 +35,4 @@
 * [Dialog](https://github.com/splimter/Flutter/wiki/Flutter-Misc#dialog)
 * [Painting](https://github.com/splimter/Flutter/wiki/Flutter-Misc#painting)
 * [Screen orientation](https://github.com/splimter/Flutter/wiki/Flutter-Misc#screen-orientation)
+* [Trigging Area](https://github.com/splimter/Flutter/wiki/Flutter-Misc#trigging-area)
