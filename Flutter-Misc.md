@@ -259,7 +259,7 @@ void main() {
 }
 ```
 
-### Trigging Area
+## Trigging Area
 `InkWell` A rectangular area of a Material that responds to touch.
 ```javascript
 class MyWidget extends StatelessWidget {
