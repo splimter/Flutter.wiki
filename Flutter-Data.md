@@ -1,5 +1,6 @@
 # Flutter Data
-### Plugins
+### Dependencies
+
 `sqflite` SQLite plugin for Flutter. Supports both iOS and Android.
 
 `path_provider` A Flutter plugin for finding commonly used locations on the filesystem. Supports iOS and Android.
@@ -50,9 +51,7 @@ SharedPreferences sharedPreferences;
 Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/SharedPref).
 
 # SQLite
-_Wating Fethi_
-_Wating Fethi_
-_Wating Fethi_
+
 
 # Firebase CRUD
 ## Setup
