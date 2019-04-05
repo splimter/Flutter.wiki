@@ -205,40 +205,35 @@ class Painter extends CustomPainter {
 * `Offset` Representing a point in **Cartesian** space a specified distance from a separately-maintained origin.
 * `shouldRepaint` Called whenever a new instance of the custom painter delegate class is provided to a new `CustomPaint` object is created with a new instance of the custom painter delegate class.
 
-This is an array of point that store the tracked pan:
-```javascript
- List<Offset> points = <Offset>[];
-```
-
-inside a `Widget build(BuildContext context)` we will make an area for painting:
-```java
-final Container PaintArea = Container(
-  margin: EdgeInsets.all(1.0),	//Don't Modify 
-  alignment: Alignment.topLeft,	//Don't Modify 
-  color: Colors.<color>,
-  child: CustomPaint(
-    painter: Painter(points),
-  ),
-);
-```
-
-
 This Gesture will mark the pan path with as pointes then stored into array, comes under body **atrb**:
 ```javascript
-GestureDetector(
-	onPanUpdate: (DragUpdateDetails details) {
-		setState(() {
-			RenderBox box = context.findRenderObject();
-			Offset point = box.globalToLocal(details.globalPosition);
-			point = point.translate(0.0, -(AppBar().preferredSize.height));
-			points = List.from(points)..add(point);
-		});
-	},
-	onPanEnd: (DragEndDetails details) {
-		points.add(null);
-	},
-	child: PaintArea,
-),
+class Paint extends StatefulWidget {
+  PaintingState createState() => new PaintingState();
+}
+
+class PaintingState extends State<Paint> {
+  //This is an array of point that store the tracked pan:
+  List<Offset> _points = <Offset>[];
+
+  Widget build(BuildContext context) {
+    return new Stack(
+      children: [
+        GestureDetector(
+          onPanUpdate: (DragUpdateDetails details) {
+            RenderBox referenceBox = context.findRenderObject();
+            Offset localPosition =
+                referenceBox.globalToLocal(details.globalPosition);
+            setState(() {
+              _points = new List.from(_points)..add(localPosition);
+            });
+          },
+          onPanEnd: (DragEndDetails details) => _points.add(null),
+        ),
+        CustomPaint(painter: new Painter(_points))
+      ],
+    );
+  }
+}
 ```
 
 Clear the `points` array:
@@ -246,7 +241,11 @@ Clear the `points` array:
 setState(() => points.clear());
 ```
 
-Checkout this [exemple](https://github.com/tensor-programming/flutter_sketcher_tutorial/tree/master/lib)
+Make an area for painting by calling the `Signature()`.
+
+Checkout this [exemple](https://github.com/tensor-programming/flutter_sketcher_tutorial/tree/master/lib).
+
+Checkout this [template](https://gist.github.com/kitttn/408aa1264b82ae8ce1c0098a270e4f52)
 
 ## Screen orientation
 import: `import 'package:flutter/services.dart';`
@@ -259,3 +258,24 @@ void main() {
   });
 }
 ```
+
+### Trigging Area
+`InkWell` A rectangular area of a Material that responds to touch.
+```javascript
+class MyWidget extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    // The InkWell Wraps our custom Widget
+    return InkWell(
+      // When the user taps the Widget
+      onTap: (){
+        <Action>
+        ));
+      },
+      child: <child>,
+    );
+  }
+``` 
+
+Check the [exemple]().
+

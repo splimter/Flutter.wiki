@@ -52,6 +52,51 @@ Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/SharedPr
 
 # SQLite
 
+Sarting by define our database, check the [Helper](https://github.com/splimter/Flutter/blob/master/Helper/DBHelper.dart) file:
+
+note: CM will be the class object that you want to add into your DB e.g: Note ...
+
+CM class should use private **properties**:
+```java
+class CM {
+
+  int _id;
+  <Type> _<prop>;
+
+  // Ctor
+  CM(this._<prop>);
+
+  CM.withId(this._id, this.<prop>);
+
+  //Getters
+  int get id => _id;
+  String get <prop> => _<prop>;
+
+  //Setters
+  set <prop>(<Type> <arg>) {
+      this.<prop> = <arg>;
+  }
+
+
+  // Convert a CM object into a Map object
+  Map<String, dynamic> toMap() {
+
+    var map = Map<String, dynamic>();
+    if (id != null) {
+      map['id'] = _id;
+    }
+    map['<prop>'] = _<prop>;
+
+    return map;
+  }
+
+  // Extract a CM object from a Map object
+  CM.fromMapObject(Map<String, dynamic> map) {
+    this._id = map['id'];
+    this._<prop> = map['<prop>'];
+  }
+}
+```
 
 # Firebase CRUD
 ## Setup

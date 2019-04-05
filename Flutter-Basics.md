@@ -89,6 +89,14 @@ void main(){
 }
 ```
 
+### Snackbar (Toast)
+
+```javascript
+Scaffold.of(context).showSnackBar(new SnackBar(
+  content: new Text("Sending Message"),
+));
+```
+
 ### Forms
 
 ```javascript
