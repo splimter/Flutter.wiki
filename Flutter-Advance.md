@@ -8,8 +8,29 @@ Widgets are of 2 types:
 
 * **StatelessWidget** These Widgets will not have to care about any variation, once created.
 * * The lifecycle: `initialization` && `build()`.
+```javascript
+class Widget extends StatelessWidget{
+  Widget build(BuildContext context) {
+    return <...>;
+  }
+}
+```
+
 * **Stateful Widget** Some other **Widgets** will handle some inner data that will change during the Widget’s lifetime. This data hence becomes **dynamic**.
 * * The lifecycle: `initState()`, `build()`, &&  `dispose()`.
+```javascript
+class Widget extends StatefulWidget {
+  createState() {
+    return WidgetState();
+  }
+}
+
+class WidgetState extends State<Widget> {
+  Widget build(context) {
+    return <...>;
+  }
+}
+```
 
 The set of data held by this Widget and which may vary during the lifetime of this Widget is called a `State`.
 
@@ -18,8 +39,6 @@ The set of data held by this Widget and which may vary during the lifetime of th
 A **State** is linked to one **BuildContext** and a **BuildContext** is linked to an **instance** of a Widget.
 
 * The `[InheritedWidget](https://medium.com/flutter-community/widget-state-buildcontext-inheritedwidget-898d671b7956#5fad)` is a special Widget, that you put in the Widgets tree as a parent of another sub-tree. All widgets part of that sub-tree will have to ability to interact with the **data** which is exposed by that `InheritedWidget`.
-
-* 
 
 
 ## BLOC Pattern

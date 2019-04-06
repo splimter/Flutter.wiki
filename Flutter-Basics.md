@@ -33,7 +33,8 @@ The core of Flutter’s layout mechanism is widgets. In Flutter, almost everythi
 
 ![](https://flutter.dev/assets/ui/layout/sample-flutter-layout-46c76f6ab08f94fa4204469dbcf6548a968052af102ae5a1ae3c78bc24e0d915.png)
 
-more on [Layouts in Flutter](https://flutter.dev/docs/development/ui/layout)
+More on [Layouts in Flutter](https://flutter.dev/docs/development/ui/layout).
+More on [Layout widgets](https://flutter.dev/docs/development/ui/widgets/layout).
 
 ### An Exemple of using Scaffold
 
@@ -231,3 +232,5 @@ Checkout the [exemple](https://github.com/splimter/Dart/blob/master/App01/src/Im
 _Flutter [Documentation](https://docs.flutter.io/index.html) && [Material Compenents](https://flutter.dev/docs/development/ui/widgets/material)_
 
 _Material [(1)icons](https://material.io/tools/icons/)_
+
+[_Visual Layout Desing_](https://flutterstudio.app/)
