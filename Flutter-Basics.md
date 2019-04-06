@@ -39,25 +39,51 @@ More on [Layout widgets](https://flutter.dev/docs/development/ui/widgets/layout)
 ### An Exemple of using Scaffold
 
 ```javascript
-var app = MaterialApp(
-    home: Scaffold(
-      appBar: AppBar(
-        title: Text('This is Title Bar'),
+MaterialApp(
+  home: Scaffold(
+  appBar: AppBar(
+    title: Text("Title"),
+    actions: <Widget>[
+      IconButton(
+        icon: Icon(Icons.add),
+        onPressed: () {},
       ),
-
-      floatingActionButton: FloatingActionButton(
-      	//child: Text('+'),
-      	child: Icon(Icons.add),
-        onPressed: () { print("cliked me"); },
-        ),
-    ),
-);
+      IconButton(
+        icon: Icon(Icons.remove),
+        onPressed: () {},
+      ),
+    ],
+  ),
+  bottomNavigationBar: BottomNavigationBar(
+    items: [
+      BottomNavigationBarItem(
+        icon: Icon(Icons.cloud_off),
+        title: Text("Disable"),
+      ),
+      BottomNavigationBarItem(
+        icon: Icon(Icons.cloud),
+        title: Text("Enable"),
+      ),
+    ],
+    onTap: (int i) => print('page $i taped'),
+    fixedColor: Colors.red,
+    // if you have more icons that couldn't fit
+    type: BottomNavigationBarType.fixed,
+  ),
+  floatingActionButton: FloatingActionButton(
+    //child: Text('+'),
+    child: Icon(Icons.add),
+    onPressed: () {
+      print("cliked me");
+    },
+  ),
+  body: Text('body'),
+));
 ```
 **[Scaffold](https://docs.flutter.io/flutter/material/Scaffold-class.html)**: Implements the basic material design visual layout structure.
 
 * **[AppBar](https://docs.flutter.io/flutter/material/AppBar-class.html)**: which is a horizontal bar typically shown at the top of an app using the `appBar` property.
-* * **title**: The primary widget displayed in the appbar.
-
+![](https://flutter.github.io/assets-for-api-docs/assets/material/app_bar.png)
 * **body**: The primary content of the scaffold.
 
 * **[FloatingActionButton](https://docs.flutter.io/flutter/material/FloatingActionButton-class.html)**: which is a circular button typically shown in the bottom right corner of the app using the `floatingActionButton` property.
