@@ -275,6 +275,6 @@ class MyWidget extends StatelessWidget {
       child: <child>,
     );
   }
-``` 
+```
 
 Flutter [Cookbook](https://flutter.dev/docs/cookbook)
