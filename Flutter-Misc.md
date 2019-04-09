@@ -277,5 +277,4 @@ class MyWidget extends StatelessWidget {
   }
 ``` 
 
-Check the [exemple]().
-
+Flutter [Cookbook](https://flutter.dev/docs/cookbook)

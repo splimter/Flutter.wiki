@@ -1,6 +1,6 @@
 # Basic App
 
-### This exemple will show a TextBox.
+### Basic exemple.
 
 ```javascript
 import 'package:flutter/material.dart';
@@ -26,6 +26,8 @@ The first thing to do is to import a Library from Flutter to get content on scre
 **[MaterialApp](https://docs.flutter.io/flutter/material/MaterialApp-class.html)**: A convenience widget that wraps a number of widgets that are commonly required for material design applications.
 
 `runApp(<Widget_app>)` Inflate the given widget and attach it to the screen.
+
+Oversimplified [exemple](https://flutter.dev/docs/get-started/codelab)
 
 ### Flutter Layouts
 
@@ -126,6 +128,19 @@ Scaffold.of(context).showSnackBar(new SnackBar(
 
 ### Forms
 
+Basic TextField:
+```javascript
+TextField(
+  autocorrect: true,
+  autofocus: true,
+  decoration: InputDecoration(
+    icon: Icon(Icons.perm_identity),
+    hintText: 'User name',
+    labelText: 'Your name'
+  ),
+);
+```
+
 ```javascript
   Widget Field(){
     return TextFormField(
@@ -191,6 +206,7 @@ onPressed: () {
 ```
 
 `currentState` The State for the widget in the tree that currently has this global key.
+
 
 Checkout this, [exemple 1](https://github.com/splimter/Flutter/tree/master/App02), [exemple 2](https://github.com/splimter/Flutter/tree/master/Button%20and%20Input).
 
