@@ -9,3 +9,44 @@ You need a `MaterialApp` or a `WidgetsApp` arround your widget. They provide the
 
 [source](https://stackoverflow.com/questions/50214338/flutter-error-mediaquery-of-called-with-a-context-that-does-not-contain-a-med)
 
+### Q
+
+```
+* What went wrong:
+Execution failed for task ':app:transformDexArchiveWithExternalLibsDexMergerForDebug'.
+> com.android.builder.dexing.DexArchiveMergerException: Error while merging dex archives: <...>
+  The number of method references in a .dex file cannot exceed 64K.
+  Learn how to resolve this issue at https://developer.android.com/tools/building/multidex.html
+```
+
+### A
+Add multidex library to android app depedency (/android/app/build.gradle):
+
+```
+android {
+  ...
+  defaultConfig {
+    ...
+    multiDexEnabled true
+  }
+  ...
+}
+...
+dependencies {
+  implementation 'com.android.support:multidex:1.0.3' // use latest version
+  ...
+}
+```
+
+### Q
+
+```
+*******************************************************************************************
+The Gradle failure may have been because of AndroidX incompatibilities in this Flutter app.
+See https://goo.gl/CP92wY for more information on the problem and how to fix it.
+*******************************************************************************************
+```
+
+### A
+
+[AndroidX migration](https://flutter.dev/docs/development/packages-and-plugins/androidx-compatibility#not-recommended-manually-migrate-your-app).

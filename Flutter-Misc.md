@@ -144,7 +144,7 @@ Future showNotification() async {
       androidPlatformChannelSpecifics, iOSPlatformChannelSpecifics);
   await flutterLocalNotificationsPlugin.show(
     0,
-    '<Notification_Title>t',
+    '<Notification_Title>',
     '<Notification_desc>',
     platformChannelSpecifics,
     payload: '<Notification_Payload>',

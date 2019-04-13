@@ -100,17 +100,17 @@ class CM {
 
 # Firebase CRUD
 ## Setup
-* Goto [Firebase](https://console.firebase.google.com) make a project, enable `test mdoe`.
+* Goto [Firebase](https://console.firebase.google.com) make a project, enable `test mode`.
 * In Database make a Collection sample.
 * In Project Overview, Add Firebase to your Android app.
 In you working dir goto `android\app\src\main\AndroidManifest.xml` file, then copy the package name and use it in **Andoid Package Name**.
 * Download the config file and palce it in `android\app`.
-* Follow the instruction
+* Follow the instruction.
 * In Project Overview, Add Firebase to your IOS app.
 In you working dir goto `android\app\src\main\AndroidManifest.xml` file, then copy the package name and use it in **Andoid Package Name**.
 * Download the config file and palce it in `ios\runner`.
 * Skip all
-* goto `pubspec.yaml` file and add `cloud_firestorm` under **dependencies**.
+* goto `pubspec.yaml` file and add `cloud_firestorm: ^0.9.13+1` under **dependencies**.
 
 ## Operate
 In order to use the firebase in your app add the `import 'package:cloud_firestore/cloud_firestore.dart';`.
@@ -157,7 +157,7 @@ documentReference.delete().whenComplete((){
 Snippet that show all db documents:
 ```javascript
 StreamBuilder(
-  stream: Firestore.instance.collection(<collection_name>).snapshots(),
+  stream: Firestore.instance.collection("<collection_name>").snapshots(),
   builder: (context, snapshot) {
     return ListView.builder(
       shrinkWrap: true,
@@ -167,7 +167,7 @@ StreamBuilder(
         return Row(
           children: <Widget>[
             Expanded(
-              child: Text(ds[<feild_name>].toString()),
+              child: Text(ds["<feild_name>"].toString()),
             ),
           ],
         );
@@ -178,3 +178,45 @@ StreamBuilder(
 ```
 
 Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/Firebase%20Exemple).
+
+## Upload && Download
+
+After Setting up the firebase and link it with the app add in 
+* `android\gradle.properties`:
+```javascript
+android.useAndroidX=true
+android.enableJetifier=true
+```
+* `android\build.gradle`:
+```javascript
+subprojects {
+    project.configurations.all {
+        resolutionStrategy.eachDependency { details ->
+            if (details.requested.group == 'com.android.support'
+                    && !details.requested.name.contains('multidex') ) {
+                details.useVersion "26.1.0"
+            }
+        }
+    }
+}
+
+```
+
+
+```javascript
+Future<File> _downloadFile(String url, String filename) async {
+  var request = await httpClient.getUrl(Uri.parse(url));
+  var response = await request.close();
+  var bytes = await consolidateHttpClientResponseBytes(response);
+  String dir = (await getApplicationDocumentsDirectory()).path;
+  File file = new File('/storage/emulated/0/Download/$filename');
+  await file.writeAsBytes(bytes);
+  return file;
+}
+```
+
+```javascript
+_downloadFile(
+    '<url>',
+    '<filename>');
+```
