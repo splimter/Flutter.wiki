@@ -49,4 +49,25 @@ See https://goo.gl/CP92wY for more information on the problem and how to fix it.
 
 ### A
 
+* `android\gradle.properties`:
+```javascript
+android.useAndroidX=true
+android.enableJetifier=true
+```
+* `android\build.gradle`:
+```javascript
+subprojects {
+    project.configurations.all {
+        resolutionStrategy.eachDependency { details ->
+            if (details.requested.group == 'com.android.support'
+                    && !details.requested.name.contains('multidex') ) {
+                details.useVersion "26.1.0"
+            }
+        }
+    }
+}
+
+```
+
+
 [AndroidX migration](https://flutter.dev/docs/development/packages-and-plugins/androidx-compatibility#not-recommended-manually-migrate-your-app).

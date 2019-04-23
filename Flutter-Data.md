@@ -98,6 +98,12 @@ class CM {
 }
 ```
 
+_Not Finished ;(_
+
+_Not Finished ;(_
+
+_Not Finished ;(_
+
 # Firebase CRUD
 ## Setup
 * Goto [Firebase](https://console.firebase.google.com) make a project, enable `test mode`.
@@ -181,28 +187,7 @@ Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/Firebase
 
 ## Upload && Download
 
-After Setting up the firebase and link it with the app add in 
-* `android\gradle.properties`:
-```javascript
-android.useAndroidX=true
-android.enableJetifier=true
-```
-* `android\build.gradle`:
-```javascript
-subprojects {
-    project.configurations.all {
-        resolutionStrategy.eachDependency { details ->
-            if (details.requested.group == 'com.android.support'
-                    && !details.requested.name.contains('multidex') ) {
-                details.useVersion "26.1.0"
-            }
-        }
-    }
-}
-
-```
-
-
+Setup download function:
 ```javascript
 Future<File> _downloadFile(String url, String filename) async {
   var request = await httpClient.getUrl(Uri.parse(url));
@@ -215,6 +200,7 @@ Future<File> _downloadFile(String url, String filename) async {
 }
 ```
 
+Call the download function:
 ```javascript
 _downloadFile(
     '<url>',
