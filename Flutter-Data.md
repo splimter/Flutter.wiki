@@ -116,7 +116,7 @@ In you working dir goto `android\app\src\main\AndroidManifest.xml` file, then co
 In you working dir goto `android\app\src\main\AndroidManifest.xml` file, then copy the package name and use it in **Andoid Package Name**.
 * Download the config file and palce it in `ios\runner`.
 * Skip all
-* goto `pubspec.yaml` file and add `cloud_firestorm: ^0.9.13+1` under **dependencies**.
+* goto `pubspec.yaml` file and add `cloud_firestore: ^0.9.13+1` under **dependencies**.
 
 ## Operate
 In order to use the firebase in your app add the `import 'package:cloud_firestore/cloud_firestore.dart';`.
