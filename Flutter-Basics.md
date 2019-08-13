@@ -36,6 +36,7 @@ The core of Flutter’s layout mechanism is widgets. In Flutter, almost everythi
 ![](https://flutter.dev/assets/ui/layout/sample-flutter-layout-46c76f6ab08f94fa4204469dbcf6548a968052af102ae5a1ae3c78bc24e0d915.png)
 
 More on [Layouts in Flutter](https://flutter.dev/docs/development/ui/layout).
+
 More on [Layout widgets](https://flutter.dev/docs/development/ui/widgets/layout).
 
 ### An Exemple of using Scaffold
@@ -247,8 +248,8 @@ class <Model> {
 Widget build(context) {
     return ListView.builder(
         itemCount: <num_of_item>,
-        itemBuilder: (context){
-          return <Widget>;
+        itemBuilder: (context, index){
+          return <Widget>[index];
         }
     );
   }
@@ -259,6 +260,8 @@ Widget build(context) {
 * The `itemCount` callback will be called only with indices greater than or equal to zero and less than itemCount.
 
 * The `itemBuilder` should actually create the widget instances when called.
+
+_note:_ if the `listview` was in **Row/Column** widget wrap it using `Expanded()`.
 
 ### Container
 
@@ -272,6 +275,104 @@ Widget build(context) {
 
 
 Checkout the [exemple](https://github.com/splimter/Dart/blob/master/App01/src/ImgList.dart).
+
+## Understanding Layout
+
+let's set a widget for testing purpose.
+```dart
+class CTest1 extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: <Widget>[
+        Text("Block 1 "),
+        Text("Block 2 "),
+        Text("Block 3 "),
+      ],
+    );
+  }
+}
+```
+
+In body we have a `Container` that has a `Column` let's start.
+
+If we want to represent our widget like this:
+```
+X
+X
+    X
+    X
+        X
+        X
+```
+
+Since a widget is above other widget the keep in mind that the main parrent has a `Column` widget.
+
+```dart
+Align(
+  alignment: Alignment.centerLeft,
+  child: Column(
+    children: <Widget>[
+       CTest1(),
+      CTest1(),
+    ],
+  ),
+),
+Align(
+  alignment: Alignment.center,
+  child: Column(
+    children: <Widget>[
+      CTest1(),
+      CTest1(),
+    ],
+  ),
+),
+Align(
+  alignment: Alignment.centerRight,
+  child: Column(
+    children: <Widget>[
+      CTest1(),
+      CTest1(),
+    ],
+  ),
+),
+```
+
+If we want to represent our widget like this:
+```
+XX
+    XX 
+        XX  
+```
+
+Since a widget is above other widget the keep in mind that the main parrent has a `Row` widget.
+
+```dart
+Row(
+  mainAxisAlignment: MainAxisAlignment.start,
+  children: <Widget>[
+    CTest1(),
+    CTest1(),
+  ],
+),
+Row(
+  mainAxisAlignment: MainAxisAlignment.center,
+  children: <Widget>[
+    CTest1(),
+    CTest1(),
+  ],
+),
+Row(
+  mainAxisAlignment: MainAxisAlignment.end,
+  children: <Widget>[
+    CTest1(),
+    CTest1(),
+  ],
+),
+```
+
+* The `mainAxisAlignment` in a `Column` will set your widget **up** or **down** (Y axe), while in a `Row` it will set them **left** or **right** (X axe).
+* The `crossAxisAlignment` in a `Column` will set your widget **left** or **right** (X axe), while in a `Row` it will set them **up** or **down** (Y axe).
 
 _Flutter [Documentation](https://docs.flutter.io/index.html) && [Material Compenents](https://flutter.dev/docs/development/ui/widgets/material)_
 

@@ -14,6 +14,7 @@
 * [HTTP request](https://github.com/splimter/Flutter/wiki/Flutter-Basics#http-request)
 * [ListView](https://github.com/splimter/Flutter/wiki/Flutter-Basics#listview)
 * [Container](https://github.com/splimter/Flutter/wiki/Flutter-Basics#container)
+* [Understanding Layout](https://github.com/splimter/Flutter/wiki/Flutter-Basics#understanding-layout)
 
 ### Flutter Advance
 
