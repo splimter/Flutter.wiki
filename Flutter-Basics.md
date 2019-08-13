@@ -84,9 +84,9 @@ MaterialApp(
 ```
 **[Scaffold](https://docs.flutter.io/flutter/material/Scaffold-class.html)**: Implements the basic material design visual layout structure.
 
-![](https://flutter.github.io/assets-for-api-docs/assets/material/app_bar.png)
-
 * **[AppBar](https://docs.flutter.io/flutter/material/AppBar-class.html)**: which is a horizontal bar typically shown at the top of an app using the `appBar` property.
+
+![](https://flutter.github.io/assets-for-api-docs/assets/material/app_bar.png)
 
 * **body**: The primary content of the scaffold.
 
