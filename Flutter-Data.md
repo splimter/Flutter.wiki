@@ -45,7 +45,7 @@ SharedPreferences sharedPreferences;
   }
 ```
 ### hint
-* Use a ` TextEditingController` variable to get the input from `TextField`.
+* Use a `TextEditingController` variable to get the input from `TextField`.
 * Use the `controller` atribute to assing that varibale.
 
 Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/SharedPref).
@@ -202,7 +202,79 @@ Future<File> _downloadFile(String url, String filename) async {
 
 Call the download function:
 ```javascript
-_downloadFile(
-    '<url>',
-    '<filename>');
+_downloadFile('<url>','<filename>');
+```
+
+## Json
+#### File
+in **pubspec.yaml** add the json file under the assert (in this example the file is under data/msg.json )
+```dart
+var messages = const [];
+
+Future setMessages() async {
+  var content = await rootBundle.loadString('data/msg.json');
+  var collection = json.decode(content);
+  setState(() {
+    messages = collection;
+  });
+}
+
+void initState(){
+  setMessages();
+  super.initState();
+}
+```
+
+#### HTTP
+in **pubspec.yaml** under `dev_dependencies` add `http: ^0.12.0+2`.
+You can get the json using http request
+```dart
+//To Change
+http.Response response =
+    await http.get("http://www.mocky.io/v2/5d543d652f00002b008614f0");
+String content = response.body;
+```
+_note:_ You can use [mocky](www.mocky.io) for testing purpose.
+
+### Json Serializable
+It provides Dart Build System builders for handling JSON, The builders generate code when they find members annotated with classes defined in `package:json_annotation`.
+
+in **pubspec.yaml** add:
+```yaml
+dependencies:
+  json_annotation: ^2.0.0
+
+dev_dependencies:
+  build_runner: ^1.0.0
+  json_serializable: ^2.0.0
+```
+
+Make a Model for json data:
+```dart
+import 'package:json_annotation/json_annotation.dart';
+
+part 'message.g.dart';
+
+@JsonSerializable()
+class Message{
+  final String title;
+  final String body;
+
+  Message(this.title, this.body);
+
+  factory Message.fromJson(Map<String, dynamic> json) =>
+    _$MessageFromJson(json);
+}
+```
+
+Do some modification in previous code:
+
+```dart
+//To Add
+List<Message> _msg = collection.map((json)=>Message.fromJson(json)).toList();
+
+//To Change
+setState(() {
+  messages = _msg;
+});
 ```

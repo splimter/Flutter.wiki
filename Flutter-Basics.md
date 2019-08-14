@@ -258,8 +258,35 @@ Widget build(context) {
 `ListView.builder` Creates a scrollable, linear array of widgets that are created on demand.
 
 * The `itemCount` callback will be called only with indices greater than or equal to zero and less than itemCount.
-
 * The `itemBuilder` should actually create the widget instances when called.
+
+For better desing use the `ListeTile` as a child, a line separator can be added by changing `ListView.builder` to `ListView.separated` and adding `separatorBuilder: (BuildContext context, int index)=>Divider(),`.
+```dart
+class CustomList extends StatelessWidget {
+  final names = ["Alpha", "Beta", "Gamma"];
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      child: ListView.builder(
+        itemCount: names.length,
+        itemBuilder: (BuildContext context, int index) {
+          return ListTile(
+            leading: CircleAvatar(
+              child: Text(names[index].substring(0,1)),
+            ),
+            title: Text(names[index]),
+            subtitle: Text("More Details"),
+            trailing: CircleAvatar(
+              child: Icon(Icons.remove_circle),
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
+```
 
 _note:_ if the `listview` was in **Row/Column** widget wrap it using `Expanded()`.
 

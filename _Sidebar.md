@@ -27,6 +27,7 @@
 * [Shared Preference](https://github.com/splimter/Flutter/wiki/Flutter-Data#shared-preference)
 * [SQLite](https://github.com/splimter/Flutter/wiki/Flutter-Data#sqlite)
 * [Firebase CRUD](https://github.com/splimter/Flutter/wiki/Flutter-Data#firebase-crud)
+* [Json](https://github.com/splimter/Flutter/wiki/Flutter-Data#json)
 
 ### Flutter Misc
 

@@ -69,5 +69,20 @@ subprojects {
 
 ```
 
-
 [AndroidX migration](https://flutter.dev/docs/development/packages-and-plugins/androidx-compatibility#not-recommended-manually-migrate-your-app).
+
+### Q
+```
+[SEVERE] Failed to snapshot build script .dart_tool/build/entrypoint/build.dart.
+This is likely caused by a misconfigured builder definition.
+```
+
+### A
+Use a correct build_runner version:
+```yaml
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^1.0.0
+  json_serializable: ^2.0.0
+```
