@@ -27,13 +27,13 @@ for veiw helper use the flag `debugPaintSizeEnabled = true;` in **main**, need t
 
 ### Setting up animation
 
-First we need to declare the animation.
+First we need to declare the animation:
 ```javascript
   Animation<double> <varAnim>;
   AnimationController <varCont>;
 ```
 
-After that we set the initail state
+After that we set the initial state:
 ```javascript
 initState() {
 	super.initState();
@@ -57,7 +57,7 @@ you can use the `AnimationController` object to invok some action like:
 ```javascript
 <varCont>.forward();	// start the animation from 0 to 1.
 <varCont>.reverse();	// replay the animation from 1 to 0.
-<varCont>.reset();		// rest the animation to 0.
+<varCont>.reset();		// reset the animation to 0.
 ```
 
 Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/App04/lib).

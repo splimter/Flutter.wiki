@@ -81,8 +81,6 @@ This is likely caused by a misconfigured builder definition.
 Use a correct build_runner version:
 ```yaml
 dev_dependencies:
-  flutter_test:
-    sdk: flutter
   build_runner: ^1.0.0
   json_serializable: ^2.0.0
 ```
