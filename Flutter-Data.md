@@ -267,6 +267,8 @@ class Message{
 }
 ```
 
+Run `flutter pub run build_runner build`.
+
 Do some modification in previous code:
 
 ```dart

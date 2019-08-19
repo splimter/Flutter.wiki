@@ -41,3 +41,4 @@
 * [Painting](https://github.com/splimter/Flutter/wiki/Flutter-Misc#painting)
 * [Screen orientation](https://github.com/splimter/Flutter/wiki/Flutter-Misc#screen-orientation)
 * [Trigging Area](https://github.com/splimter/Flutter/wiki/Flutter-Misc#trigging-area)
+* [Suggestion Menu](https://github.com/splimter/Flutter/wiki/Flutter-Misc#flutter-textfield-suggestion)

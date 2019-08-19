@@ -277,4 +277,96 @@ class MyWidget extends StatelessWidget {
   }
 ```
 
+## Flutter TextField Suggestion
+
+```dart
+import 'package:flutter/material.dart';
+import 'package:autocomplete_textfield/autocomplete_textfield.dart';
+
+import 'model/city_model.dart';
+import 'home.dart';
+
+class SearchBar extends StatefulWidget {
+  SearchBar({Key key}) : super(key: key);
+
+  @override
+  _SearchBar createState() => new _SearchBar(key);
+}
+
+//TODO Set the Type should be same as above 
+GlobalKey<AutoCompleteTextFieldState<X>> key = new GlobalKey();
+
+class _SearchBar extends State<SearchBar> {
+  AutoCompleteTextField searchTextField;
+
+  _SearchBar(Key key);
+
+  Widget row(String city) {
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      children: <Widget>[
+        Text(
+          city,
+          style: TextStyle(fontSize: 16.0),
+        ),
+      ],
+    );
+  }
+
+  @override
+  void initState() {
+    super.initState();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+        elevation: 10,
+        child: Padding(
+          padding: EdgeInsets.all(10),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.start,
+            children: <Widget>[
+              //TODO Set the Type 
+              searchTextField = AutoCompleteTextField<X>(
+                key: key,
+                clearOnSubmit: false,
+                //TODO Set the data 
+                suggestions: X,
+                style: TextStyle(color: Colors.black, fontSize: 16.0),
+                decoration: InputDecoration(
+                  contentPadding: EdgeInsets.fromLTRB(10.0, 5.0, 10.0, 5.0),
+                  hintText: "Search Name",
+                  hintStyle: TextStyle(color: Colors.black),
+                ),
+                itemFilter: (item, query) {
+                  //If json Set X else remove it
+                  return item.X
+                      .toLowerCase()
+                      .startsWith(query.toLowerCase());
+                },
+                itemSorter: (a, b) {
+                  //If json Set X else remove it
+                  return a.X.compareTo(b.X);
+                },
+                itemSubmitted: (item) {
+                  setState(() {
+                    //If json Set X else remove it
+                    searchTextField.textField.controller.text = item.X;
+                  });
+                },
+                itemBuilder: (context, item) {
+                  // ui for the autocomplete row
+                  //If json Set X else remove it
+                  return row(item.X);
+                },
+              ),
+            ],
+          ),
+        ));
+  }
+}
+
+```
+
 Flutter [Cookbook](https://flutter.dev/docs/cookbook)
