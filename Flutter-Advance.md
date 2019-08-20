@@ -60,6 +60,55 @@ Its a state management system for Flutter recommended by Google developers. It h
 
 `Stream<S> transform <S>(StreamTransformer<T, S> streamTransformer)` Applies streamTransformer to this stream.
 
+### Quick example
+
+Make a data modle:
+```dart
+import 'dart:async';
+
+import 'package:flutter/cupertino.dart';
+
+class Bloc extends ChangeNotifier  {
+
+  String _wind = "";
+
+  String get wind => _wind;
+
+  // for validation
+  apply(){
+    notifyListeners();
+  }
+}
+
+```
+
+Wrape main Widget:
+```dart
+ChangeNotifierProvider<Bloc>(
+  builder: (_) => Bloc(),
+  child: Home(),
+),
+```
+
+To set Data:
+```dart
+...
+@override
+  Widget build(BuildContext context) {
+    final blocModel = Provider.of<Bloc>(context);
+    ....
+    //Always better use the apply function
+    blocModel.apply();
+```
+
+To get Data:
+```dart
+Widget build(BuildContext context) {
+  final blocModel = Provider.of<Bloc>(context);
+  ...
+  Text(blocModel.wind),
+```
+
 ## RXDart
 
 RxDart is an implementation of the popular reactiveX api for asynchronous programming, leveraging the native Dart Streams api.
