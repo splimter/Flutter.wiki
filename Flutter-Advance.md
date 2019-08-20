@@ -106,3 +106,12 @@ onChanged:  <bloc>.<varC>,
 ```
 
 Checkout this [exemple](https://github.com/splimter/Flutter/tree/master/App03/lib).
+
+# Build Your App
+
+```bash
+flutter build appbundle
+flutter build apk --split-per-abi
+```
+
+For more detail check the [main docs](https://flutter.dev/docs/deployment/android)
