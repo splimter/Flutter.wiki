@@ -84,3 +84,9 @@ dev_dependencies:
   build_runner: ^1.0.0
   json_serializable: ^2.0.0
 ```
+
+### Q
+When Keyboard go up it show Overflow error
+
+### A
+Under `Scaffold` Add `resizeToAvoidBottomPadding: false,`.

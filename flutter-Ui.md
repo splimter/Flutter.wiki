@@ -113,3 +113,6 @@ class Inbox extends StatelessWidget {
   }
 }
 ```
+
+## Custom Loading Widget
+[Flutter Spinkit](https://pub.dev/packages/flutter_spinkit), A collection of loading indicators animated with flutter. Heavily inspired by @tobiasahlin's SpinKit.
