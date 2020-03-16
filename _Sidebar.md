@@ -8,6 +8,7 @@
 * [Basic App](https://github.com/splimter/Flutter/wiki/Flutter-Basics#basic-app)
 * [Flutter Layouts](https://github.com/splimter/Flutter/wiki/Flutter-Basics#flutter-layouts)
 * [An Exemple of using Scaffold](https://github.com/splimter/Flutter/wiki/Flutter-Basics#an-exemple-of-using-scaffold)
+* [Images](https://github.com/splimter/Flutter/wiki/Flutter-Basics#Images)
 * [Using custom Widget](https://github.com/splimter/Flutter/wiki/Flutter-Basics#using-custom-widget)
 * [Snackbar (Toast)](https://github.com/splimter/Flutter/wiki/Flutter-Basics#snackbar-toast)
 * [Forms](https://github.com/splimter/Flutter/wiki/Flutter-Basics#forms)
@@ -18,6 +19,7 @@
 
 ### Flutter UI
 * [Flutter UI](https://github.com/splimter/Flutter/wiki/Flutter-Ui)
+* [Example 1](https://github.com/splimter/Flutter/wiki/Flutter-Ui#Example-1)
 
 ### Flutter Advance
 

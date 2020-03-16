@@ -46,6 +46,7 @@ MaterialApp(
   home: Scaffold(
   appBar: AppBar(
     title: Text("Title"),
+    backgroundColor: Colors.blueGrey[400],
     actions: <Widget>[
       IconButton(
         icon: Icon(Icons.add),
@@ -95,6 +96,21 @@ MaterialApp(
 * * **child**: The widget below this widget in the tree.
 * * * **Icon**: Creates an icon, `Icons.<material_icons(1)>`
 * * **onPressed**: called when the button is tapped.
+
+### Images
+```dart
+// from network
+Image.network(URL)
+
+// short way
+Image.asset('images/dice1.png')
+
+// more controlle
+Image(
+  width: 200,
+  image: AssetImage('images/dice1.png'),
+)
+```
 
 ### Using custom Widget
 

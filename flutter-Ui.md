@@ -116,3 +116,103 @@ class Inbox extends StatelessWidget {
 
 ## Custom Loading Widget
 [Flutter Spinkit](https://pub.dev/packages/flutter_spinkit), A collection of loading indicators animated with flutter. Heavily inspired by @tobiasahlin's SpinKit.
+
+## Widget and params
+```dart
+// set data to pass
+MICardLine('0541233212'),
+MICardLine('Mobile Developer'),
+```
+```dart
+// set ctor
+final String text;
+const MICardLine(this.text, {Key key, }) : super(key: key);
+
+// set data from param
+Text(text)
+```
+
+## ListTile
+```dart
+// scratch
+Row(
+  children: <Widget>[
+    Icon(
+      icon,
+      color: Colors.blueGrey[900],
+    ),
+    SizedBox(
+      width: 25,
+    ),
+    Text(text,
+        style: TextStyle(
+            fontSize: 10,
+            fontWeight: FontWeight.bold,
+            color: Colors.blueGrey[900])),
+  ],
+)
+
+// pre-build
+ListTile(
+  leading: Icon(icon),
+  title: Text(text,
+      style: TextStyle(
+          fontSize: 10,
+          fontWeight: FontWeight.bold,
+          color: Colors.blueGrey[900])),
+)
+```
+
+## Example 1
+
+![](https://imgur.com/2Oud9In)
+```dart
+Container(
+  child: Column(
+    mainAxisAlignment: MainAxisAlignment.center,
+    children: <Widget>[
+      CircleAvatar(
+        radius: 50,
+        backgroundColor: Colors.red,
+      ),
+      Text('Merah Soheyb',
+          style:
+              TextStyle(fontSize: 30, fontWeight: FontWeight.bold)),
+      SizedBox(width: 150,child: Divider(color: Colors.white,),),
+      MICardLine('0541233212', Icons.phone),
+      MICardLine('Mobile Developer', Icons.code),
+    ],
+  ),
+)
+
+class MICardLine extends StatelessWidget {
+  final String text;
+  final IconData icon;
+
+  const MICardLine(
+    this.text,
+    this.icon, {
+    Key key,
+  }) : super(key: key);
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      color: Colors.blueGrey[400],
+      margin: EdgeInsets.symmetric(vertical: 10, horizontal: 25),
+      child: Padding(
+        padding: const EdgeInsets.all(8.0),
+        child: ListTile(
+          leading: Icon(icon),
+          title: Text(text,
+              style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.blueGrey[900])),
+        ),
+      ),
+    );
+  }
+}
+
+```
