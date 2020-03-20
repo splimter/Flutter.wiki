@@ -280,3 +280,29 @@ setState(() {
   messages = _msg;
 });
 ```
+
+### GraphQL 
+* set schema:
+```gql
+type Person {
+   id: String!
+   name: String!
+   lastName: String!
+   age: String!
+}
+
+type Query {
+   allPersons: [Person!]
+}
+```
+* add dependancies
+```yaml
+  graphql_flutter: ^3.0.0
+  http: ^0.12.0+4
+```
+* Get this [example](https://github.com/splimter/Flutter/tree/master/GraphQL).
+
+code explanation:
+
+* Set the Class that is compatible with the schema.
+* Set the queries in QueryMutation class, you can run examples on the dashboard to make sure that you have a correct syntax.

@@ -90,3 +90,16 @@ When Keyboard go up it show Overflow error
 
 ### A
 Under `Scaffold` Add `resizeToAvoidBottomPadding: false,`.
+
+### Q
+Unhandled Exception: ServicesBinding.defaultBinaryMessenger was accessed before the binding was initialized.
+
+### A
+```dart
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(Delta(
+    model: ProductDataModel(),
+  ));
+}
+```
