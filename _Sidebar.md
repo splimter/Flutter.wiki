@@ -16,6 +16,8 @@
 * [ListView](https://github.com/splimter/Flutter/wiki/Flutter-Basics#listview)
 * [Container](https://github.com/splimter/Flutter/wiki/Flutter-Basics#container)
 * [Understanding Layout](https://github.com/splimter/Flutter/wiki/Flutter-Basics#understanding-layout)
+* [Gesture Detector](https://github.com/splimter/Flutter/wiki/Flutter-Basics#GestureDetector)
+* [Gesture Detector](https://github.com/splimter/Flutter/wiki/Flutter-Basics#Navigating)
 
 ### Flutter UI
 * [Flutter UI](https://github.com/splimter/Flutter/wiki/Flutter-Ui)

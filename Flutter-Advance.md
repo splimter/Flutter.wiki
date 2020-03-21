@@ -135,19 +135,19 @@ final <var> =
 ```
 
 Add data to Stream in **bloc**:
-```javascript
+```dart
 Stream<T> get <varS> => <privateVar>.stream.transform(<validatorName>);
 ```
 
 When the data change:
-```javascript
+```dart
 Function(T) get <varC> => <privateVar>.sink.add;
 ```
 
 Widgets use **StreamBuilders** to change their contents depending on values coming a stream.
 
 can be used:
-```javascript
+```dart
 stream: <bloc>.<varS>,
 .
 .

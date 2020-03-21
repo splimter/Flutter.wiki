@@ -2,7 +2,7 @@
 
 ### Basic exemple.
 
-```javascript
+```dart
 import 'package:flutter/material.dart';
 
 void main(){
@@ -41,7 +41,7 @@ More on [Layout widgets](https://flutter.dev/docs/development/ui/widgets/layout)
 
 ### An Exemple of using Scaffold
 
-```javascript
+```dart
 MaterialApp(
   home: Scaffold(
   appBar: AppBar(
@@ -260,7 +260,17 @@ class <Model> {
 
 ### ListView
 
-```javascript
+```dart
+ListView(
+  children: <Widget>[
+    TaskItem('task#1'),
+    TaskItem('task#2'),
+    TaskItem('task#3'),
+  ],
+)
+```
+
+```dart
 Widget build(context) {
     return ListView.builder(
         itemCount: <num_of_item>,
@@ -384,8 +394,8 @@ Align(
 If we want to represent our widget like this:
 ```
 XX
-    XX 
-        XX  
+    XX
+        XX
 ```
 
 Since a widget is above other widget the keep in mind that the main parrent has a `Row` widget.
@@ -416,6 +426,38 @@ Row(
 
 * The `mainAxisAlignment` in a `Column` will set your widget **up** or **down** (Y axe), while in a `Row` it will set them **left** or **right** (X axe).
 * The `crossAxisAlignment` in a `Column` will set your widget **left** or **right** (X axe), while in a `Row` it will set them **up** or **down** (Y axe).
+ 
+### GestureDetector
+```dart
+new GestureDetector(
+  child:  Text('Body Text'),
+  onDoubleTap: ()=>print('double tap'),
+  onTap: ()=>print('single tap'),
+  onLongPress: ()=>print('long tap'),
+)
+```
+
+### Navigation
+```dart
+// Straight forward way
+Navigator.push(context, MaterialPageRoute(builder: (context) {
+  return Screen2();
+}));
+
+Navigator.pop(context);
+
+// Using routes
+return MaterialApp(
+  initialRoute: '/',
+  routes: {
+    '/': (context) => Screen0(),
+    '/first': (context) => Screen1(),
+    '/second': (context) => Screen2(),
+  },
+);
+
+Navigator.pushNamed(context, '/first');
+```
 
 _Flutter [Documentation](https://docs.flutter.io/index.html) && [Material Compenents](https://flutter.dev/docs/development/ui/widgets/material)_
 
