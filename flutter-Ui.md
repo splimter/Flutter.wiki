@@ -131,6 +131,17 @@ class Inbox extends StatelessWidget {
 }
 ```
 
+## BottomSheet
+
+```dart
+// if its a Widget then
+onPressed: () {
+  showModalBottomSheet(context: context, builder: buildBottomSheet);
+},
+// if its a state[less/full] widget then
+builder:(context)=> AddTaskScreen()
+```
+
 ## Custom Loading Widget
 [Flutter Spinkit](https://pub.dev/packages/flutter_spinkit), A collection of loading indicators animated with flutter. Heavily inspired by @tobiasahlin's SpinKit.
 
@@ -177,6 +188,18 @@ ListTile(
           fontSize: 10,
           fontWeight: FontWeight.bold,
           color: Colors.blueGrey[900])),
+)
+```
+
+## Round Corner
+```dart
+Container(
+  decoration: BoxDecoration(
+      color: Colors.white,
+      borderRadius: BorderRadius.only(
+        topLeft: Radius.circular(20.0),
+        topRight: Radius.circular(20.0),
+      )),
 )
 ```
 
